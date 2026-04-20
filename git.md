@@ -1,7 +1,14 @@
-cd /你的路径
-git init
-git remote add origin https://github.com/你的用户名/你的仓库名.git
-git add .
-git commit -m "push local files"
-git branch -M main
-git push -u origin main
+#设置用户名
+git config --global user.name "wangxuegang-sky"
+#设置用户名邮箱地址
+git config --global user.name "192918896@qq.com"
+#查看设置
+git config --list
+#查看仓库状态
+git status
+#放到暂存区
+git add test.txt
+#从暂存区提交到仓库
+git commit -m "add test.txt"
+#删除仓库文件
+git rm test.txt
